@@ -1,0 +1,2264 @@
+{
+  "$id": "1",
+  "Readers": [
+    {
+      "$id": "2",
+      "ReaderID": 1,
+      "LastName": "Иванов",
+      "FirstName": "Иван",
+      "Patronymic": "Иванович",
+      "TicketNumber": "ЧБ-0001",
+      "TicketIssueDate": "2025-04-21T00:00:00+03:00",
+      "LastReregistration": "2026-02-21T00:00:00+03:00",
+      "FullName": "Иванов Иван Иванович",
+      "Loans": [
+        {
+          "$id": "3",
+          "LoanID": 1,
+          "CopyID": 1,
+          "ReaderID": 1,
+          "IssueDate": "2026-04-11T00:00:00+03:00",
+          "DueDate": "2026-05-11T00:00:00+03:00",
+          "ReturnDate": null,
+          "IsReturned": false,
+          "BookCopy": {
+            "$id": "4",
+            "CopyID": 1,
+            "BookID": 1,
+            "InventoryNumber": "Т-01-001",
+            "Status": "Выдана",
+            "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+            "Book": {
+              "$id": "5",
+              "BookID": 1,
+              "Title": "Война и мир",
+              "LibraryCode": "Т-01",
+              "PublicationYear": 1869,
+              "PublicationPlace": "Москва",
+              "PublisherName": "Русский вестник",
+              "TotalCopies": 4,
+              "AvailableCopies": 2,
+              "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+              "BookAuthors": [
+                {
+                  "$id": "6",
+                  "BookID": 1,
+                  "AuthorID": 1,
+                  "Book": {
+                    "$ref": "5"
+                  },
+                  "Author": {
+                    "$id": "7",
+                    "AuthorID": 1,
+                    "LastName": "Толстой",
+                    "FirstName": "Лев",
+                    "Patronymic": "Николаевич",
+                    "FullName": "Толстой Лев Николаевич",
+                    "BookAuthors": [
+                      {
+                        "$ref": "6"
+                      },
+                      {
+                        "$id": "8",
+                        "BookID": 6,
+                        "AuthorID": 1,
+                        "Book": {
+                          "$id": "9",
+                          "BookID": 6,
+                          "Title": "Анна Каренина",
+                          "LibraryCode": "Т-02",
+                          "PublicationYear": null,
+                          "PublicationPlace": "",
+                          "PublisherName": "",
+                          "TotalCopies": 2,
+                          "AvailableCopies": 2,
+                          "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+                          "BookAuthors": [
+                            {
+                              "$ref": "8"
+                            }
+                          ],
+                          "BookCopies": [
+                            {
+                              "$id": "10",
+                              "CopyID": 15,
+                              "BookID": 6,
+                              "InventoryNumber": "Т-02-20260421-001",
+                              "Status": "В наличии",
+                              "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+                              "Book": {
+                                "$ref": "9"
+                              },
+                              "Loans": []
+                            },
+                            {
+                              "$id": "11",
+                              "CopyID": 16,
+                              "BookID": 6,
+                              "InventoryNumber": "Т-02-20260421-8137",
+                              "Status": "В наличии",
+                              "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+                              "Book": {
+                                "$ref": "9"
+                              },
+                              "Loans": []
+                            }
+                          ],
+                          "AuthorsList": "Толстой Лев Николаевич"
+                        },
+                        "Author": {
+                          "$ref": "7"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "BookCopies": [
+                {
+                  "$ref": "4"
+                },
+                {
+                  "$id": "12",
+                  "CopyID": 2,
+                  "BookID": 1,
+                  "InventoryNumber": "Т-01-002",
+                  "Status": "В наличии",
+                  "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+                  "Book": {
+                    "$ref": "5"
+                  },
+                  "Loans": []
+                },
+                {
+                  "$id": "13",
+                  "CopyID": 3,
+                  "BookID": 1,
+                  "InventoryNumber": "Т-01-003",
+                  "Status": "В наличии",
+                  "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+                  "Book": {
+                    "$ref": "5"
+                  },
+                  "Loans": []
+                },
+                {
+                  "$id": "14",
+                  "CopyID": 14,
+                  "BookID": 1,
+                  "InventoryNumber": "Т-01-20260421-5978",
+                  "Status": "В наличии",
+                  "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+                  "Book": {
+                    "$ref": "5"
+                  },
+                  "Loans": []
+                }
+              ],
+              "AuthorsList": "Толстой Лев Николаевич"
+            },
+            "Loans": [
+              {
+                "$ref": "3"
+              }
+            ]
+          },
+          "Reader": {
+            "$ref": "2"
+          },
+          "Fine": {
+            "$id": "15",
+            "FineID": 1,
+            "ReaderID": 1,
+            "LoanID": 1,
+            "Amount": 150.00,
+            "Reason": "Просрочка возврата книги",
+            "IsPaid": false,
+            "IssueDate": "2026-04-19T00:00:00+03:00",
+            "Reader": {
+              "$ref": "2"
+            },
+            "Loan": {
+              "$ref": "3"
+            }
+          }
+        }
+      ],
+      "Fines": [
+        {
+          "$ref": "15"
+        }
+      ]
+    },
+    {
+      "$id": "16",
+      "ReaderID": 2,
+      "LastName": "Петрова",
+      "FirstName": "Анна",
+      "Patronymic": "Сергеевна",
+      "TicketNumber": "ЧБ-0002",
+      "TicketIssueDate": "2025-10-21T00:00:00+03:00",
+      "LastReregistration": "2026-03-21T00:00:00+03:00",
+      "FullName": "Петрова Анна Сергеевна",
+      "Loans": [],
+      "Fines": []
+    }
+  ],
+  "Authors": [
+    {
+      "$ref": "7"
+    },
+    {
+      "$id": "17",
+      "AuthorID": 2,
+      "LastName": "Достоевский",
+      "FirstName": "Фёдор",
+      "Patronymic": "Михайлович",
+      "FullName": "Достоевский Фёдор Михайлович",
+      "BookAuthors": [
+        {
+          "$id": "18",
+          "BookID": 2,
+          "AuthorID": 2,
+          "Book": {
+            "$id": "19",
+            "BookID": 2,
+            "Title": "Преступление и наказание",
+            "LibraryCode": "Д-01",
+            "PublicationYear": 1866,
+            "PublicationPlace": "Санкт-Петербург",
+            "PublisherName": "Русский вестник",
+            "TotalCopies": 2,
+            "AvailableCopies": 2,
+            "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+            "BookAuthors": [
+              {
+                "$ref": "18"
+              }
+            ],
+            "BookCopies": [
+              {
+                "$id": "20",
+                "CopyID": 4,
+                "BookID": 2,
+                "InventoryNumber": "Д-01-001",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+                "Book": {
+                  "$ref": "19"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "21",
+                "CopyID": 5,
+                "BookID": 2,
+                "InventoryNumber": "Д-01-002",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+                "Book": {
+                  "$ref": "19"
+                },
+                "Loans": []
+              }
+            ],
+            "AuthorsList": "Достоевский Фёдор Михайлович"
+          },
+          "Author": {
+            "$ref": "17"
+          }
+        },
+        {
+          "$id": "22",
+          "BookID": 7,
+          "AuthorID": 2,
+          "Book": {
+            "$id": "23",
+            "BookID": 7,
+            "Title": "АААА",
+            "LibraryCode": "ААА",
+            "PublicationYear": null,
+            "PublicationPlace": "СПб",
+            "PublisherName": "аааааа",
+            "TotalCopies": 1,
+            "AvailableCopies": 1,
+            "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+            "BookAuthors": [
+              {
+                "$ref": "22"
+              }
+            ],
+            "BookCopies": [
+              {
+                "$id": "24",
+                "CopyID": 27,
+                "BookID": 7,
+                "InventoryNumber": "ААА-20260421-001",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+                "Book": {
+                  "$ref": "23"
+                },
+                "Loans": []
+              }
+            ],
+            "AuthorsList": "Достоевский Фёдор Михайлович"
+          },
+          "Author": {
+            "$ref": "17"
+          }
+        }
+      ]
+    },
+    {
+      "$id": "25",
+      "AuthorID": 3,
+      "LastName": "Пушкин",
+      "FirstName": "Александр",
+      "Patronymic": "Сергеевич",
+      "FullName": "Пушкин Александр Сергеевич",
+      "BookAuthors": [
+        {
+          "$id": "26",
+          "BookID": 3,
+          "AuthorID": 3,
+          "Book": {
+            "$id": "27",
+            "BookID": 3,
+            "Title": "Евгений Онегин",
+            "LibraryCode": "П-01",
+            "PublicationYear": 1833,
+            "PublicationPlace": "Санкт-Петербург",
+            "PublisherName": "Типография Департамента народного просвещения",
+            "TotalCopies": 14,
+            "AvailableCopies": 14,
+            "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+            "BookAuthors": [
+              {
+                "$ref": "26"
+              }
+            ],
+            "BookCopies": [
+              {
+                "$id": "28",
+                "CopyID": 6,
+                "BookID": 3,
+                "InventoryNumber": "П-01-001",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+                "Book": {
+                  "$ref": "27"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "29",
+                "CopyID": 7,
+                "BookID": 3,
+                "InventoryNumber": "П-01-002",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+                "Book": {
+                  "$ref": "27"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "30",
+                "CopyID": 8,
+                "BookID": 3,
+                "InventoryNumber": "П-01-003",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+                "Book": {
+                  "$ref": "27"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "31",
+                "CopyID": 9,
+                "BookID": 3,
+                "InventoryNumber": "П-01-004",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+                "Book": {
+                  "$ref": "27"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "32",
+                "CopyID": 17,
+                "BookID": 3,
+                "InventoryNumber": "П-01-20260421-3868",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-16T00:00:00",
+                "Book": {
+                  "$ref": "27"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "33",
+                "CopyID": 18,
+                "BookID": 3,
+                "InventoryNumber": "П-01-20260421-3868",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-16T00:00:00",
+                "Book": {
+                  "$ref": "27"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "34",
+                "CopyID": 19,
+                "BookID": 3,
+                "InventoryNumber": "П-01-20260421-3868",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-16T00:00:00",
+                "Book": {
+                  "$ref": "27"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "35",
+                "CopyID": 20,
+                "BookID": 3,
+                "InventoryNumber": "П-01-20260421-3868",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-16T00:00:00",
+                "Book": {
+                  "$ref": "27"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "36",
+                "CopyID": 21,
+                "BookID": 3,
+                "InventoryNumber": "П-01-20260421-3868",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-16T00:00:00",
+                "Book": {
+                  "$ref": "27"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "37",
+                "CopyID": 22,
+                "BookID": 3,
+                "InventoryNumber": "П-01-20260421-3868",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-16T00:00:00",
+                "Book": {
+                  "$ref": "27"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "38",
+                "CopyID": 23,
+                "BookID": 3,
+                "InventoryNumber": "П-01-20260421-3868",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-16T00:00:00",
+                "Book": {
+                  "$ref": "27"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "39",
+                "CopyID": 24,
+                "BookID": 3,
+                "InventoryNumber": "П-01-20260421-3868",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-16T00:00:00",
+                "Book": {
+                  "$ref": "27"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "40",
+                "CopyID": 25,
+                "BookID": 3,
+                "InventoryNumber": "П-01-20260421-3868",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-16T00:00:00",
+                "Book": {
+                  "$ref": "27"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "41",
+                "CopyID": 26,
+                "BookID": 3,
+                "InventoryNumber": "П-01-20260421-3868",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-16T00:00:00",
+                "Book": {
+                  "$ref": "27"
+                },
+                "Loans": []
+              }
+            ],
+            "AuthorsList": "Пушкин Александр Сергеевич"
+          },
+          "Author": {
+            "$ref": "25"
+          }
+        }
+      ]
+    },
+    {
+      "$id": "42",
+      "AuthorID": 4,
+      "LastName": "Булгаков",
+      "FirstName": "Михаил",
+      "Patronymic": "Афанасьевич",
+      "FullName": "Булгаков Михаил Афанасьевич",
+      "BookAuthors": [
+        {
+          "$id": "43",
+          "BookID": 5,
+          "AuthorID": 4,
+          "Book": {
+            "$id": "44",
+            "BookID": 5,
+            "Title": "test",
+            "LibraryCode": "test",
+            "PublicationYear": 2025,
+            "PublicationPlace": "test",
+            "PublisherName": "test",
+            "TotalCopies": 100,
+            "AvailableCopies": 100,
+            "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+            "BookAuthors": [
+              {
+                "$ref": "43"
+              }
+            ],
+            "BookCopies": [
+              {
+                "$id": "45",
+                "CopyID": 28,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "46",
+                "CopyID": 29,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "47",
+                "CopyID": 30,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "48",
+                "CopyID": 31,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "49",
+                "CopyID": 32,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "50",
+                "CopyID": 33,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "51",
+                "CopyID": 34,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "52",
+                "CopyID": 35,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "53",
+                "CopyID": 36,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "54",
+                "CopyID": 37,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "55",
+                "CopyID": 38,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "56",
+                "CopyID": 39,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "57",
+                "CopyID": 40,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "58",
+                "CopyID": 41,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "59",
+                "CopyID": 42,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "60",
+                "CopyID": 43,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "61",
+                "CopyID": 44,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "62",
+                "CopyID": 45,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "63",
+                "CopyID": 46,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "64",
+                "CopyID": 47,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "65",
+                "CopyID": 48,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "66",
+                "CopyID": 49,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "67",
+                "CopyID": 50,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "68",
+                "CopyID": 51,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "69",
+                "CopyID": 52,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "70",
+                "CopyID": 53,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "71",
+                "CopyID": 54,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "72",
+                "CopyID": 55,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "73",
+                "CopyID": 56,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "74",
+                "CopyID": 57,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "75",
+                "CopyID": 58,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "76",
+                "CopyID": 59,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "77",
+                "CopyID": 60,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "78",
+                "CopyID": 61,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "79",
+                "CopyID": 62,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "80",
+                "CopyID": 63,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "81",
+                "CopyID": 64,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "82",
+                "CopyID": 65,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "83",
+                "CopyID": 66,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "84",
+                "CopyID": 67,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "85",
+                "CopyID": 68,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "86",
+                "CopyID": 69,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "87",
+                "CopyID": 70,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "88",
+                "CopyID": 71,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "89",
+                "CopyID": 72,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "90",
+                "CopyID": 73,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "91",
+                "CopyID": 74,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "92",
+                "CopyID": 75,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "93",
+                "CopyID": 76,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "94",
+                "CopyID": 77,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "95",
+                "CopyID": 78,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "96",
+                "CopyID": 79,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "97",
+                "CopyID": 80,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "98",
+                "CopyID": 81,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "99",
+                "CopyID": 82,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "100",
+                "CopyID": 83,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "101",
+                "CopyID": 84,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "102",
+                "CopyID": 85,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "103",
+                "CopyID": 86,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "104",
+                "CopyID": 87,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "105",
+                "CopyID": 88,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "106",
+                "CopyID": 89,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "107",
+                "CopyID": 90,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "108",
+                "CopyID": 91,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "109",
+                "CopyID": 92,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "110",
+                "CopyID": 93,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "111",
+                "CopyID": 94,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "112",
+                "CopyID": 95,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "113",
+                "CopyID": 96,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "114",
+                "CopyID": 97,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "115",
+                "CopyID": 98,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "116",
+                "CopyID": 99,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "117",
+                "CopyID": 100,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "118",
+                "CopyID": 101,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "119",
+                "CopyID": 102,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "120",
+                "CopyID": 103,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "121",
+                "CopyID": 104,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "122",
+                "CopyID": 105,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "123",
+                "CopyID": 106,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "124",
+                "CopyID": 107,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "125",
+                "CopyID": 108,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "126",
+                "CopyID": 109,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "127",
+                "CopyID": 110,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "128",
+                "CopyID": 111,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "129",
+                "CopyID": 112,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "130",
+                "CopyID": 113,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "131",
+                "CopyID": 114,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "132",
+                "CopyID": 115,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "133",
+                "CopyID": 116,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "134",
+                "CopyID": 117,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "135",
+                "CopyID": 118,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "136",
+                "CopyID": 119,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "137",
+                "CopyID": 120,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "138",
+                "CopyID": 121,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "139",
+                "CopyID": 122,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "140",
+                "CopyID": 123,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "141",
+                "CopyID": 124,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "142",
+                "CopyID": 125,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "143",
+                "CopyID": 126,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "144",
+                "CopyID": 127,
+                "BookID": 5,
+                "InventoryNumber": "test-20260421-4910",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-19T00:00:00",
+                "Book": {
+                  "$ref": "44"
+                },
+                "Loans": []
+              }
+            ],
+            "AuthorsList": "Булгаков Михаил Афанасьевич"
+          },
+          "Author": {
+            "$ref": "42"
+          }
+        },
+        {
+          "$id": "145",
+          "BookID": 4,
+          "AuthorID": 4,
+          "Book": {
+            "$id": "146",
+            "BookID": 4,
+            "Title": "Мастер и Маргарита",
+            "LibraryCode": "Б-01",
+            "PublicationYear": 1967,
+            "PublicationPlace": "Москва",
+            "PublisherName": "Художественная литература",
+            "TotalCopies": 4,
+            "AvailableCopies": 3,
+            "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+            "BookAuthors": [
+              {
+                "$ref": "145"
+              }
+            ],
+            "BookCopies": [
+              {
+                "$id": "147",
+                "CopyID": 10,
+                "BookID": 4,
+                "InventoryNumber": "Б-01-001",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+                "Book": {
+                  "$ref": "146"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "148",
+                "CopyID": 11,
+                "BookID": 4,
+                "InventoryNumber": "Б-01-002",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+                "Book": {
+                  "$ref": "146"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "149",
+                "CopyID": 12,
+                "BookID": 4,
+                "InventoryNumber": "Б-01-20260421-8401",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+                "Book": {
+                  "$ref": "146"
+                },
+                "Loans": []
+              },
+              {
+                "$id": "150",
+                "CopyID": 13,
+                "BookID": 4,
+                "InventoryNumber": "Б-01-20260421-2939",
+                "Status": "В наличии",
+                "AcquisitionDate": "2026-04-21T00:00:00+03:00",
+                "Book": {
+                  "$ref": "146"
+                },
+                "Loans": []
+              }
+            ],
+            "AuthorsList": "Булгаков Михаил Афанасьевич"
+          },
+          "Author": {
+            "$ref": "42"
+          }
+        }
+      ]
+    }
+  ],
+  "Books": [
+    {
+      "$ref": "5"
+    },
+    {
+      "$ref": "19"
+    },
+    {
+      "$ref": "27"
+    },
+    {
+      "$ref": "146"
+    },
+    {
+      "$ref": "44"
+    },
+    {
+      "$ref": "9"
+    }
+  ],
+  "BookAuthors": [
+    {
+      "$ref": "43"
+    },
+    {
+      "$ref": "145"
+    },
+    {
+      "$ref": "26"
+    },
+    {
+      "$ref": "18"
+    },
+    {
+      "$ref": "6"
+    },
+    {
+      "$ref": "8"
+    }
+  ],
+  "BookCopies": [
+    {
+      "$ref": "4"
+    },
+    {
+      "$ref": "12"
+    },
+    {
+      "$ref": "13"
+    },
+    {
+      "$ref": "20"
+    },
+    {
+      "$ref": "21"
+    },
+    {
+      "$ref": "28"
+    },
+    {
+      "$ref": "29"
+    },
+    {
+      "$ref": "30"
+    },
+    {
+      "$ref": "31"
+    },
+    {
+      "$ref": "147"
+    },
+    {
+      "$ref": "148"
+    },
+    {
+      "$ref": "149"
+    },
+    {
+      "$ref": "150"
+    },
+    {
+      "$ref": "14"
+    },
+    {
+      "$ref": "10"
+    },
+    {
+      "$ref": "11"
+    },
+    {
+      "$ref": "32"
+    },
+    {
+      "$ref": "33"
+    },
+    {
+      "$ref": "34"
+    },
+    {
+      "$ref": "35"
+    },
+    {
+      "$ref": "36"
+    },
+    {
+      "$ref": "37"
+    },
+    {
+      "$ref": "38"
+    },
+    {
+      "$ref": "39"
+    },
+    {
+      "$ref": "40"
+    },
+    {
+      "$ref": "41"
+    },
+    {
+      "$ref": "45"
+    },
+    {
+      "$ref": "46"
+    },
+    {
+      "$ref": "47"
+    },
+    {
+      "$ref": "48"
+    },
+    {
+      "$ref": "49"
+    },
+    {
+      "$ref": "50"
+    },
+    {
+      "$ref": "51"
+    },
+    {
+      "$ref": "52"
+    },
+    {
+      "$ref": "53"
+    },
+    {
+      "$ref": "54"
+    },
+    {
+      "$ref": "55"
+    },
+    {
+      "$ref": "56"
+    },
+    {
+      "$ref": "57"
+    },
+    {
+      "$ref": "58"
+    },
+    {
+      "$ref": "59"
+    },
+    {
+      "$ref": "60"
+    },
+    {
+      "$ref": "61"
+    },
+    {
+      "$ref": "62"
+    },
+    {
+      "$ref": "63"
+    },
+    {
+      "$ref": "64"
+    },
+    {
+      "$ref": "65"
+    },
+    {
+      "$ref": "66"
+    },
+    {
+      "$ref": "67"
+    },
+    {
+      "$ref": "68"
+    },
+    {
+      "$ref": "69"
+    },
+    {
+      "$ref": "70"
+    },
+    {
+      "$ref": "71"
+    },
+    {
+      "$ref": "72"
+    },
+    {
+      "$ref": "73"
+    },
+    {
+      "$ref": "74"
+    },
+    {
+      "$ref": "75"
+    },
+    {
+      "$ref": "76"
+    },
+    {
+      "$ref": "77"
+    },
+    {
+      "$ref": "78"
+    },
+    {
+      "$ref": "79"
+    },
+    {
+      "$ref": "80"
+    },
+    {
+      "$ref": "81"
+    },
+    {
+      "$ref": "82"
+    },
+    {
+      "$ref": "83"
+    },
+    {
+      "$ref": "84"
+    },
+    {
+      "$ref": "85"
+    },
+    {
+      "$ref": "86"
+    },
+    {
+      "$ref": "87"
+    },
+    {
+      "$ref": "88"
+    },
+    {
+      "$ref": "89"
+    },
+    {
+      "$ref": "90"
+    },
+    {
+      "$ref": "91"
+    },
+    {
+      "$ref": "92"
+    },
+    {
+      "$ref": "93"
+    },
+    {
+      "$ref": "94"
+    },
+    {
+      "$ref": "95"
+    },
+    {
+      "$ref": "96"
+    },
+    {
+      "$ref": "97"
+    },
+    {
+      "$ref": "98"
+    },
+    {
+      "$ref": "99"
+    },
+    {
+      "$ref": "100"
+    },
+    {
+      "$ref": "101"
+    },
+    {
+      "$ref": "102"
+    },
+    {
+      "$ref": "103"
+    },
+    {
+      "$ref": "104"
+    },
+    {
+      "$ref": "105"
+    },
+    {
+      "$ref": "106"
+    },
+    {
+      "$ref": "107"
+    },
+    {
+      "$ref": "108"
+    },
+    {
+      "$ref": "109"
+    },
+    {
+      "$ref": "110"
+    },
+    {
+      "$ref": "111"
+    },
+    {
+      "$ref": "112"
+    },
+    {
+      "$ref": "113"
+    },
+    {
+      "$ref": "114"
+    },
+    {
+      "$ref": "115"
+    },
+    {
+      "$ref": "116"
+    },
+    {
+      "$ref": "117"
+    },
+    {
+      "$ref": "118"
+    },
+    {
+      "$ref": "119"
+    },
+    {
+      "$ref": "120"
+    },
+    {
+      "$ref": "121"
+    },
+    {
+      "$ref": "122"
+    },
+    {
+      "$ref": "123"
+    },
+    {
+      "$ref": "124"
+    },
+    {
+      "$ref": "125"
+    },
+    {
+      "$ref": "126"
+    },
+    {
+      "$ref": "127"
+    },
+    {
+      "$ref": "128"
+    },
+    {
+      "$ref": "129"
+    },
+    {
+      "$ref": "130"
+    },
+    {
+      "$ref": "131"
+    },
+    {
+      "$ref": "132"
+    },
+    {
+      "$ref": "133"
+    },
+    {
+      "$ref": "134"
+    },
+    {
+      "$ref": "135"
+    },
+    {
+      "$ref": "136"
+    },
+    {
+      "$ref": "137"
+    },
+    {
+      "$ref": "138"
+    },
+    {
+      "$ref": "139"
+    },
+    {
+      "$ref": "140"
+    },
+    {
+      "$ref": "141"
+    },
+    {
+      "$ref": "142"
+    },
+    {
+      "$ref": "143"
+    },
+    {
+      "$ref": "144"
+    }
+  ],
+  "Loans": [
+    {
+      "$ref": "3"
+    }
+  ],
+  "Fines": [
+    {
+      "$ref": "15"
+    }
+  ]
+}
